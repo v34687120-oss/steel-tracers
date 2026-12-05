@@ -10,7 +10,7 @@
   <meta property="og:description" content="Тактический танковый симулятор 1928–1945. Скачать для Windows, Mac и Android.">
   <meta property="og:image" content="assets/img/hero.png">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css?v=178">
+  <link rel="stylesheet" href="assets/css/style.css?v=179">
 </head>
 <body class="gate-locked">
   <div class="noise" aria-hidden="true"></div>
@@ -96,7 +96,7 @@
         </div>
       </div>
       <div class="hero-version">
-        <span class="pulse"></span> СБОРКА <b id="version-badge">1.6.10</b>
+        <span class="pulse"></span> СБОРКА <b id="version-badge">1.6.11</b>
       </div>
       <a class="scroll-hint" href="#about" aria-label="Листать вниз"><span></span></a>
     </section>
@@ -201,6 +201,10 @@
         <img src="assets/tanks/maus.png" alt="Maus" loading="lazy">
         <figcaption><span>11</span> Maus · 128-мм и 75-мм пушки</figcaption>
       </figure>
+      <figure class="shot">
+        <img src="assets/tanks/fv4005.png" alt="FV4005" loading="lazy">
+        <figcaption><span>12</span> FV4005 · 183-мм «Бабаха»</figcaption>
+      </figure>
     </section>
 
     <section class="section tanks-section" id="tanks">
@@ -287,7 +291,7 @@
             <code>SteelTracers.exe</code>. Установка не нужна.
           </p>
           <div class="download-meta">
-            <div><span>Версия</span><strong id="download-version">1.6.10</strong></div>
+            <div><span>Версия</span><strong id="download-version">1.6.11</strong></div>
             <div><span>Платформа</span><strong>Windows 10/11 · x64</strong></div>
             <div><span>Размер</span><strong id="download-size">69 МБ</strong></div>
             <div><span>Обновлено</span><strong id="download-date">15.11.2026</strong></div>
@@ -322,19 +326,19 @@
           <h2>Играть на Mac</h2>
           <p>
             Нативного <code>.app</code> пока нет: Unity собирает macOS-версию только на Mac.
-            Зато <strong>актуальная сборка 1.6.10</strong> запускается на Mac через Wine-обёртку
+            Зато <strong>актуальная сборка 1.6.11</strong> запускается на Mac через Wine-обёртку
             <strong>PlayOnMac 4.4.4</strong>. Скачай игру (тот же архив, что для Windows)
             и установщик PlayOnMac — инструкция ниже.
           </p>
           <div class="download-meta">
-            <div><span>Игра</span><strong>SteelTracers-Windows.zip · 1.6.10</strong></div>
+            <div><span>Игра</span><strong>SteelTracers-Windows.zip · 1.6.11</strong></div>
             <div><span>Размер</span><strong id="mac-size">244 МБ</strong></div>
             <div><span>Обёртка</span><strong>PlayOnMac 4.4.4</strong></div>
             <div><span>Система</span><strong>macOS 10.15+ · Intel / Apple Silicon</strong></div>
           </div>
-          <a class="btn btn-amber btn-large download-btn" id="mac-download-button" href="downloads/download.html?file=windows&v=178">
+          <a class="btn btn-amber btn-large download-btn" id="mac-download-button" href="downloads/download.html?file=windows&v=179">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>
-            <span id="mac-download-label">Скачать игру для Mac (1.6.10)</span>
+            <span id="mac-download-label">Скачать игру для Mac (1.6.11)</span>
           </a>
           <p class="download-note" id="mac-download-note">
             Игра — это Windows-сборка, она запускается через PlayOnMac. Отдельно скачай
@@ -344,7 +348,7 @@
           </p>
           <p class="download-note">
             Старый готовый архив со встроенным PlayOnMac (версия игры 1.3.0):
-            <a href="downloads/download.html?file=windows&v=178">SteelTracers-Windows.zip (Wine)</a>
+            <a href="downloads/download.html?file=windows&v=179">SteelTracers-Windows.zip (Wine)</a>
             &nbsp;·&nbsp;
             <a href="downloads/README-MAC.txt" target="_blank" rel="noopener">читать инструкцию без скачивания</a>
           </p>
@@ -471,7 +475,7 @@
             <strong>пехота</strong> или <strong>авиация</strong>. Для игры через интернет нужен проброс портов
             <strong>TCP 47778 / UDP 47777</strong> или VPN вроде ZeroTier/Radmin.
           </p>
-          <a class="btn btn-amber btn-large download-btn" href="downloads/download.html?file=android&v=178">
+          <a class="btn btn-amber btn-large download-btn" href="downloads/download.html?file=android&v=179">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>
             Скачать Steel Tracers для Android
           </a>
@@ -495,6 +499,21 @@
         <p>Сайт обновляется вместе с игрой: техника, характеристики и ссылка на сборку.</p>
       </div>
       <ol class="timeline" id="timeline">
+        <li>
+          <div class="timeline-date">05.12.2026</div>
+          <div class="timeline-body">
+            <h3>1.6.11 — FV4005 «Бабаха», трофеи-рулетка и промокоды</h3>
+            <ul>
+              <li>Секретная британская САУ FV4005 Stage II: 183-мм орудие, 200 мм пробития, перезарядка 10 с, средняя броня, БР 7.0 — как у Maus.</li>
+              <li>Отдельная ветка «СПЕЦ» появляется только после получения машины. До открытия FV4005 в дереве нет.</li>
+              <li>Если купить/открыть все обычные танки, после следующего боя гарантированно выпадает особый трофей с FV4005.</li>
+              <li>Трофеи теперь с рулеткой. Техника падает редко: около 2%, а после получения FV4005 — почти никогда (0.5%). Если машина уже есть, выпадает золото или усилитель.</li>
+              <li>FV4005 нельзя взять в авиацию. В бою можно выбрать сторону — против Германии или против СССР.</li>
+              <li>Промокоды: <b>STEEL2026</b> (+750 Gold, +1500 XP), <b>BABAHA</b> (+1200 Gold), <b>TRACERS</b> (+500 Gold, +800 XP). Вводятся в настройках. Старый <b>090545</b> по-прежнему открывает всю технику.</li>
+              <li>Проброс портов на роутере: UDP 47777, TCP 47778 и TCP 47779 — мультиплеер доступен из внешней сети.</li>
+            </ul>
+          </div>
+        </li>
         <li>
           <div class="timeline-date">27.11.2026</div>
           <div class="timeline-body">
@@ -1271,9 +1290,9 @@
     <div id="modal-content"></div>
   </dialog>
 
-  <script src="config.js?v=178"></script>
-  <script src="assets/js/gate.js?v=178"></script>
-  <script src="assets/js/app.js?v=178"></script>
+  <script src="config.js?v=179"></script>
+  <script src="assets/js/gate.js?v=179"></script>
+  <script src="assets/js/app.js?v=179"></script>
 </body>
 </html>
 
