@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "fpvdrone",
+  "version": "${version}",
+  "name": "FPV Drone",
+  "description": "FPV drone with a remote controller and explosive warheads. No mixins, no overwrites.",
+  "authors": ["0player012"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.fpvdrone.FpvDrone"],
+    "client": ["net.fpvdrone.client.FpvDroneClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.6",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
